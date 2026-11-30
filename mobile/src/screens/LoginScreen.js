@@ -77,8 +77,7 @@ export default function LoginScreen({ navigation }) {
           </TouchableOpacity>
 
           <Text style={styles.link}>
-            Accounts are created by your school.{'
-'}
+            Accounts are created by your school.{'\n'}
             <Text style={styles.linkBold}>Ask the school office for your sign-in details.</Text>
           </Text>
         </View>
